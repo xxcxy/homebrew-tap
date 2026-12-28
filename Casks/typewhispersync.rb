@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "typewhispersync" do
-  version "1.0.3"
-  sha256 "13ddc1b2eaa34f316dddd37d60349388acceb44c3249072dfa3cfd8f6462214d"
+  version "1.0.4"
+  sha256 "45b87931b4a32b88baf72b54646aa40037806bc33d82c4829777785b3188a387"
 
   url "https://github.com/xxcxy/homebrew-tap/releases/download/v#{version}/TypeWhisperSync-v#{version}-universal.zip"
   name "TypeWhisper Sync"
