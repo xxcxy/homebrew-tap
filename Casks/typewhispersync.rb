@@ -2,7 +2,7 @@
 
 cask "typewhispersync" do
   version "1.0.1"
-  sha256 "d5e3a64704b5a51de1998a096f3b23fbd47295eea8ec7ea4e6f2a810e9aec912"
+  sha256 "13e78cbeb46eb77abe6ebbd2368d199b15a8ff19751d5a970cd857912b979b5e"
 
   url "https://github.com/xxcxy/homebrew-tap/releases/download/v#{version}/TypeWhisperSync-v#{version}-universal.zip"
   name "TypeWhisper Sync"
