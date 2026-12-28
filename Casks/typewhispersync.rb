@@ -7,9 +7,9 @@ cask "typewhispersync" do
   url "https://github.com/xxcxy/homebrew-tap/releases/download/v#{version}/TypeWhisperSync-v#{version}-universal.zip"
   name "TypeWhisper Sync"
   desc "Menu bar app that syncs TypeWhisper dictation history to an English review server"
-  homepage "https://github.com/xxcxy/typewhisper-sync"
+  homepage "https://github.com/xxcxy/homebrew-tap"
 
-  depends_on macos: ">= :ventura"
+  depends_on macos: :sonoma
 
   app "TypeWhisperSync.app"
 
