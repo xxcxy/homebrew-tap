@@ -14,4 +14,19 @@ cask "typewhispersync" do
   app "TypeWhisperSync.app"
 
   zap trash: "~/Library/Application Support/TypeWhisperSync"
+
+  caveats do
+    <<~EOS
+      TypeWhisper Sync is signed with an ad-hoc certificate, so macOS Gatekeeper
+      will block it on first launch.
+
+      To allow it to run, either:
+        • Right-click the app in /Applications, choose "Open", then click "Open"
+          in the dialog, or
+        • Remove the quarantine attribute:
+            xattr -dr com.apple.quarantine /Applications/TypeWhisperSync.app
+
+      This is only necessary once, per app, until you trust the developer.
+    EOS
+  end
 end
