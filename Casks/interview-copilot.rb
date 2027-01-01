@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "interview-copilot" do
-  version "0.2.1"
-  sha256 "c556b6e49da4964d456485bc83ef617cc14d00188e9035f31671e7379a1df519"
+  version "0.2.2"
+  sha256 "e0aa290c23aa0733596c4e7d3e3d81c59a64577ae9c1f0e9022899acc8d0ddfa"
 
   url "https://github.com/xxcxy/homebrew-tap/releases/download/interview-copilot-v#{version}/InterviewCopilot-v#{version}-universal.zip"
   name "Interview Copilot"
